@@ -1,0 +1,14 @@
+
+torch
+transformers
+scikit-learn
+joblib
+pandas
+numpy
+sentencepiece
+beautifulsoup4
+fastapi
+uvicorn
+streamlit
+requests
+huggingface-hub
